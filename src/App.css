@@ -1,38 +1,70 @@
-.App {
-  text-align: center;
+body {
+  background-color: #f8f9fa; /* light background for a clean look */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h2 {
+  font-weight: 600;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.btn-info {
+  transition: all 0.3s ease;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.btn-info:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-container, 
+.w-75, 
+.w-50 {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.table {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.table th {
+  background-color: #17a2b8;
+  color: #ffffff;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(23,162,184,0.1);
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+.navbar {
+  border-bottom: 3px solid #17a2b8;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+  transform: scale(1.05);
+  transition: all 0.2s ease;
 }
